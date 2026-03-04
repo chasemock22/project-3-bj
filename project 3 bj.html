@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+    const numbers = [45, 12, 8, 99, 33];
+    const mappedArray=numbers.map(num => num * 2);
+    console.log("Mappled Array:", mappedArray);
+    const ascending = [...mappedArray].sort((a,b) =>a-b);
+    console.log("Ascending:",ascending);
+    const descending=[...mappedArray].sort((a,b)=>b-a);
+    console.log("Descending:",descending);
+    document.getElementById("demo").innerHTML = "Mapped Array;" + mappedArray;
+    document.getElementById("demo").innerHTML += "<br> Ascending:" + ascending;
+    document.getElementById("demo").innerHTML += "<br> Descending:" + descending;
+    </script>
+</body>
+</html>
